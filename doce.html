@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doceria Mel & Cia</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Doceria Mel & Cia</h2>
+
+        <nav>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#encomenda">Encomenda</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="inicio">
+            <h1>Bolos caseiros feitos com carinho</h1>
+
+            <p>
+                Encomende o seu bolo para aniversários, cafés da tarde e momentos
+                <br>especiais.
+            </p>
+
+            <a href="#encomenda" class="botao">
+                Fazer encomenda
+            </a>
+        </div>
+
+        <section id="cardapio">
+            <h2>Cardápio</h2>
+
+            <div class="bolos">
+
+                <div class="bolo">
+                    <h3>Bolo de cenoura com chocolate</h3>
+                    <p>Massa fofinha com cobertura de chocolate.</p>
+                    <span class="preco">R$ 45,00</span>
+                </div>
+
+                <div class="bolo">
+                    <h3>Bolo de morango com chantilly</h3>
+                    <p>Recheio de morangos frescos e chantilly.</p>
+                    <span class="preco">R$ 60,00</span>
+                </div>
+
+                <div class="bolo">
+                    <h3>Bolo de brigadeiro</h3>
+                    <p>Massa de chocolate com recheio de brigadeiro.</p>
+                    <span class="preco">R$ 55,00</span>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="encomenda">
+            <h2>Encomenda</h2>
+
+            <form class="formulario" onsubmit="enviarFormulario(event)">
+
+                <p>
+                    Deixe seu nome e telefone que a doceria entra em contato
+                    para combinar o pedido.
+                </p>
+
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" name="telefone" required>
+
+                <button type="submit" class="botao">
+                    Enviar
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer id="contato">
+        <strong>Doceria Mel & Cia</strong>
+
+        <span>Telefone para encomendas: (48) 90000-0000</span>
+    </footer>
+
+    <script>
+        function enviarFormulario(event) {
+            event.preventDefault();
+
+            const nome = document.getElementById("nome").value;
+
+            alert("Obrigada, " + nome + "! Recebemos seus dados.");
+
+            event.target.reset();
+        }
+    </script>
+
+</body>
+</html>
